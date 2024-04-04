@@ -1,0 +1,32 @@
+﻿@using GestãoAluguel.ViewModel
+@model UserViewModel
+@{
+}
+
+<div class="btn-group" role="group" aria-label="Basic outlined example">
+  <button type="button" class="btn btn-outline-primary">Incluir</button>
+  <button type="button" class="btn btn-outline-primary">Alterar</button>
+  <button type="button" class="btn btn-outline-primary">Excluir</button>
+  <button type="button" class="btn btn-outline-primary">Redefinir Senha</button>
+</div>
+
+<div>
+    <table cellpadding="0" cellspacing="0">
+        <tr>
+            <th>Codigo</th>
+            <th>Nome</th>
+            <th>Observação</th>
+            <th>Ações</th>
+        </tr>
+        @*@foreach (UserViewModel customer in Model.Customers)
+        {
+            <tr>
+                <td>@customer.CustomerID</td>
+                <td>@customer.ContactName</td>
+                <td>@customer.City</td>
+                <td>@customer.Country</td>
+            </tr>
+        }*@
+    </table>
+</div>
+

@@ -1,0 +1,50 @@
+﻿@using GestãoAluguel.ViewModel
+@model LoginViewModel
+@{
+    ViewBag.Title = "Gestão aluguel";
+    Layout = null;
+}
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+<head>
+    <title>@ViewData["Title"] - Login</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/GestãoAluguel.styles.css" asp-append-version="true" />
+</head>
+
+<div class="loginLayout">
+    <h2>Gestão aluguel - Login</h2>
+    @using (Html.BeginForm("Login", "Login", FormMethod.Post))  
+    {   
+       if (@ViewBag.Message != null)  
+       {  
+          <div style="border:1px solid red">  
+             @ViewBag.Message  
+          </div>  
+       }
+
+		<table>
+			<tr>
+				<td>@Html.LabelFor(a => a.User)</td>
+				<td>@Html.TextBoxFor(a => a.User)</td>
+				<td>@Html.ValidationMessageFor(a => a.User)</td>
+			</tr>
+			<tr>
+				<td>@Html.LabelFor(a => a.Password)</td>
+				<td>@Html.PasswordFor(a => a.Password)</td>
+				<td>@Html.ValidationMessageFor(a => a.Password)</td>
+			</tr>
+			<tr>
+				<td></td>
+				<td>
+					<input type="submit" value="Login" />
+				</td>
+				<td></td>
+			</tr>
+		</table>
+    }
+</div>

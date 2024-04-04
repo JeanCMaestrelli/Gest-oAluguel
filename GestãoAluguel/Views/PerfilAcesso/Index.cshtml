@@ -1,0 +1,28 @@
+﻿@using GestãoAluguel.ViewModel
+@model List<PerfilViewModel>
+@{
+}
+
+<div class="btn-group" role="group" aria-label="Basic outlined example">
+  @*<button type="button" class="btn btn-outline-primary">Consultar</button>*@
+</div>
+
+<div>
+    <table class="table">
+       <thead>
+            <tr>
+                <th>Codigo</th>
+                <th>Descrição</th>
+            </tr>
+       </thead>
+        <tbody>
+           @foreach (PerfilViewModel perfil in @Model)
+            {
+                <tr>
+                    <td>@perfil.CODPERFIL</td>
+                    <td>@perfil.DESCRICAO</td>
+                </tr>
+            }
+       </tbody>
+    </table>
+</div>

@@ -1,0 +1,26 @@
+﻿
+@{
+}
+
+<div class="btn-group" role="group" aria-label="Basic outlined example">
+  <button type="button" class="btn btn-outline-primary">Consultar</button>
+</div>
+
+<div>
+    <table cellpadding="0" cellspacing="0">
+        <tr>
+            <th>Codigo</th>
+            <th>Descrição</th>
+            <th>Filiar</th>
+        </tr>
+        @*@foreach (UserViewModel customer in Model.Customers)
+        {
+            <tr>
+                <td>@customer.CustomerID</td>
+                <td>@customer.ContactName</td>
+                <td>@customer.City</td>
+                <td>@customer.Country</td>
+            </tr>
+        }*@
+    </table>
+</div>

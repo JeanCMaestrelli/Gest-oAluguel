@@ -1,0 +1,51 @@
+﻿@using GestãoAluguel.ViewModel
+@model List<UserViewModel>
+@{
+}
+
+<div class="btn-group" role="group" aria-label="Basic outlined example">
+  <button type="button" class="btn btn-outline-primary newUser">Incluir</button>
+  <button type="button" class="btn btn-outline-primary">Alterar</button>
+  <button type="button" class="btn btn-outline-primary">Excluir</button>
+  <button type="button" class="btn btn-outline-primary">Redefinir Senha</button>
+</div>
+
+<div>
+    <table class="table">
+       <thead>
+            <tr>
+                <th>Codigo</th>
+                <th>Nome</th>
+                <th>Observação</th>
+                <th>Ações</th>
+            </tr>
+       </thead>
+       <tbody>
+           @foreach (UserViewModel user in @Model)
+            {
+                <tr>
+                    <td>@user.CODUSUARIO</td>
+                    <td>@user.NOME</td>
+                    <td>@user.OBS</td>
+                    <td></td>
+                </tr>
+            }
+       </tbody>
+    </table>
+</div>
+
+<partial name="_NewEditUser" model="new UserViewModel()" />
+
+@section scripts{
+    <script>
+        $(function () {
+            $('.newUser').on('click', function () {
+                $('.modal').modal('show');
+            });
+
+            $('.close').on('click', function () {
+                $('.modal').modal('hide');
+            });
+        })
+    </script>
+}
