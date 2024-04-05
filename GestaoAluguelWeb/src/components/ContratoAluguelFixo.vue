@@ -63,7 +63,7 @@
 
                         <div class="labelform">
                             <label for="vlrFixo">Valor Fixo</label>
-                            <money id="vlrFixo" type="text" v-model="contrato.valorFixo" v-money="money"></money>
+                            <money id="vlrFixo" type="text" v-model="contrato.valorFixo" v-money={}></money>
                         </div>
 
                         <div class="labelform">
@@ -427,9 +427,9 @@ export default {
             let data = {
                 "Id": this.lstFaixaFaturamento.length + 1,
                 "Faixa": 'Nível ' + (this.lstFaixaFaturamento.length + 1),
-                "ValorInicial": null,
-                "ValorFinal": null,
-                "Porcentagem": null
+                "ValorInicial": 0,
+                "ValorFinal": 0,
+                "Porcentagem": 0
             }
             
             this.lstFaixaFaturamento.push(data);
